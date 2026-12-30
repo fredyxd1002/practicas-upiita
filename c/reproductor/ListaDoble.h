@@ -118,7 +118,7 @@ Nodo *insertarPosicion(Nodo *inicio, int p, char *n)
 
     if (inicio == NULL)
     {
-        printf("La lista está vacía lol\n");
+        printf("La lista está vacía\n");
         return inicio;
     }
 
